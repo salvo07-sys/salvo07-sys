@@ -1,0 +1,37 @@
+html, body {
+    padding: 0;
+    border: 0;
+    margin: 0;
+    font-size: 100%;
+    font: inherit;
+}
+
+body {
+    font-family: verdana, arial, helvetica, sans-serif;
+}
+
+.nav{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.nav{
+    padding: 1px, 3px;
+     background-color: #ffd700;
+     border-color: #e7e7e7;
+}
+.main{
+    lenght: 900px;
+    length: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+{
+    background-color: #FFD700;
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    text-align: center;
+}
+
